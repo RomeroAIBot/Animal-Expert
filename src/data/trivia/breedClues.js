@@ -585,7 +585,7 @@ export const breedClues = {
     distractors: ['Burmese Python', 'Green Anaconda', 'Boa Constrictor'],
     funFact: 'It is an excellent swimmer and has been reported far out at sea.',
     source: wiki('Reticulated_python'),
-    evidence: "it is the world's longest snake"
+    evidence: "the mainland subspecies is the world's longest snake"
   },
   'green-anaconda': {
     clue: 'A non-venomous South American boa, one of the longest and heaviest snakes, that spends most of its time in slow-moving water.',

@@ -305,5 +305,107 @@ export const frogQuestions = [
     funFact: 'The chytrid fungus attacks the skin, which frogs rely on to take in water and salts.',
     source: wiki('Chytridiomycosis'),
     evidence: 'an infectious disease in amphibians, caused by the chytrid fungi'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'frogs-k01',
+    level: 'easy',
+    topic: 'Poison frogs',
+    question: 'One golden poison frog usually carries enough poison to kill about how many people?',
+    options: ['10 to 20', 'One', '1,000', 'None; it is harmless to people'],
+    answer: '10 to 20',
+    funFact: 'That is about one milligram of poison, and it could also kill two African bull elephants.',
+    source: wiki('Golden_poison_frog'),
+    evidence: 'enough to kill between 10 and 20 humans'
+  },
+  {
+    id: 'frogs-k02',
+    level: 'intermediate',
+    topic: 'Defense',
+    question: 'How does the hairy frog of Central Africa make "claws" when attacked?',
+    options: ['It breaks the bones in its toes and pushes them through its skin', 'It grows them overnight from its fingernails', 'It sharpens its toes on rocks', 'It borrows them from shed crab shells'],
+    answer: 'It breaks the bones in its toes and pushes them through its skin',
+    funFact: 'The claws are made of bone, not keratin like real claws.',
+    source: wiki('Hairy_frog'),
+    evidence: 'apparently by intentionally breaking the bones of the toe'
+  },
+  {
+    id: 'frogs-k03',
+    level: 'easy',
+    topic: 'Species',
+    question: 'The hairy frog is also known by which scary nickname?',
+    options: ['The horror frog', 'The vampire frog', 'The zombie frog', 'The ghost frog'],
+    answer: 'The horror frog',
+    funFact: 'It is also called the Wolverine frog, after the comic-book hero with claws.',
+    source: wiki('Hairy_frog'),
+    evidence: 'also known as the horror frog or wolverine frog'
+  },
+  {
+    id: 'frogs-k04',
+    level: 'intermediate',
+    topic: 'Species',
+    question: 'Paedophryne amauensis, one of the world\'s smallest frogs at about 7.7 mm, lives in which country?',
+    options: ['Papua New Guinea', 'Brazil', 'Madagascar', 'Costa Rica'],
+    answer: 'Papua New Guinea',
+    funFact: 'It was discovered in 2009 near Amau village, which gave it its name.',
+    source: wiki('Paedophryne_amauensis'),
+    evidence: 'endemic to eastern papua new guinea'
+  },
+  {
+    id: 'frogs-k05',
+    level: 'intermediate',
+    topic: 'Species',
+    question: 'How quickly can the Pacific tree frog change its colour?',
+    options: ['Over hours or weeks', 'In a split second', 'Only once in its life', 'It cannot change colour'],
+    answer: 'Over hours or weeks',
+    funFact: 'Most are green or brown, and many show a mix of both.',
+    source: wiki('Pacific_tree_frog'),
+    evidence: 'can change colors over periods of hours and weeks'
+  },
+  {
+    id: 'frogs-k06',
+    level: 'easy',
+    topic: 'Life cycle',
+    question: 'How do frog and toad eggs usually differ?',
+    options: ['Frogs lay clumps; toads lay long strings', 'Frogs lay strings; toads lay clumps', 'Toads lay eggs on land only', 'There is no difference'],
+    answer: 'Frogs lay clumps; toads lay long strings',
+    funFact: 'The common frog of Europe often lays its clumps in garden ponds.',
+    source: wiki('Common_frog'),
+    evidence: 'frogs lay their eggs in clumps, whereas toads lay theirs in long strings'
+  },
+  {
+    id: 'frogs-k07',
+    level: 'easy',
+    topic: 'Poison frogs',
+    question: 'The strawberry poison frog has a red-and-blue colour form with a fun nickname. What is it?',
+    options: ['Blue jeans', 'Red socks', 'Cherry pie', 'Fire truck'],
+    answer: 'Blue jeans',
+    funFact: 'It is a small poison dart frog from Central America.',
+    source: wiki('Oophaga_pumilio'),
+    evidence: 'blue jeans poison frog'
+  },
+  {
+    id: 'frogs-k08',
+    level: 'intermediate',
+    topic: 'Poison frogs',
+    question: 'The bright blue "azureus" poison dart frog of Suriname is now usually counted as a form of which species?',
+    options: ['The dyeing poison dart frog', 'The golden poison frog', 'The strawberry poison frog', 'The red-eyed tree frog'],
+    answer: 'The dyeing poison dart frog',
+    funFact: 'Dyeing poison dart frogs come in many colour forms, including mostly yellow ones.',
+    source: wiki('Dendrobates_tinctorius'),
+    evidence: 'now usually considered a morph of the dyeing poison dart frog'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'frogs-m01',
+    level: 'easy',
+    topic: 'Words',
+    question: 'What is a group of frogs called?',
+    options: ['An army', 'A knot', 'A pride', 'A flock'],
+    answer: 'An army',
+    funFact: 'A group of toads, on the other hand, is called a knot.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 48'
   }
 ];

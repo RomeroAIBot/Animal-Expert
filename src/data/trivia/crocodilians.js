@@ -144,5 +144,106 @@ export const crocodilianQuestions = [
     funFact: 'The phrase was already well known in ancient Greece and Rome.',
     source: wiki('Crocodile_tears'),
     evidence: 'the expression comes from an ancient anecdote that crocodiles weep for the victims they are eating'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'crocodilians-k01',
+    level: 'intermediate',
+    topic: 'Species',
+    question: 'Which is the smallest member of the alligator and caiman family?',
+    options: ['Cuvier\'s dwarf caiman', 'Black caiman', 'Chinese alligator', 'Spectacled caiman'],
+    answer: 'Cuvier\'s dwarf caiman',
+    funFact: 'An adult weighs only about 6 to 7 kg.',
+    source: wiki('Cuvier%27s_dwarf_caiman'),
+    evidence: 'smallest extant species in the alligator and caiman family'
+  },
+  {
+    id: 'crocodilians-k02',
+    level: 'easy',
+    topic: 'Saltwater crocodile',
+    question: 'What is the informal Australian nickname for the saltwater crocodile?',
+    options: ['Saltie', 'Snappy', 'Big Blue', 'Old Rocky'],
+    answer: 'Saltie',
+    funFact: 'Freshwater crocodiles are often called "freshies."',
+    source: wiki('Saltwater_crocodile'),
+    evidence: 'informally, the saltie'
+  },
+  {
+    id: 'crocodilians-k03',
+    level: 'intermediate',
+    topic: 'Saltwater crocodile',
+    question: 'Saltwater crocodiles swim so far out to sea that some have turned up as far away as which islands?',
+    options: ['Fiji', 'Hawaii', 'Iceland', 'The Falklands'],
+    answer: 'Fiji',
+    funFact: 'In the past, a population even lived in the Seychelles, about 3,000 km from the nearest other one.',
+    source: wiki('Saltwater_crocodile'),
+    evidence: 'appeared occasionally in areas far away from their general range, up to fiji'
+  },
+  {
+    id: 'crocodilians-k04',
+    level: 'difficult',
+    topic: 'Saltwater crocodile',
+    question: 'About how much would a 7-metre saltwater crocodile weigh?',
+    options: ['About 2,000 kg', 'About 200 kg', 'About 700 kg', 'About 7,000 kg'],
+    answer: 'About 2,000 kg',
+    funFact: 'That is about as much as a large car.',
+    source: wiki('Saltwater_crocodile'),
+    evidence: 'would weigh around 2,000 kg'
+  },
+  {
+    id: 'crocodilians-k05',
+    level: 'difficult',
+    topic: 'Gharial',
+    question: 'How many eggs does a female gharial lay in one nest?',
+    options: ['20 to 95', '1 or 2', '5 to 10', 'Over 500'],
+    answer: '20 to 95',
+    funFact: 'The females gather in spring to dig their nests in sandy riverbanks.',
+    source: wiki('Gharial'),
+    evidence: 'in which they lay 20-95 eggs'
+  },
+  {
+    id: 'crocodilians-k06',
+    level: 'easy',
+    topic: 'Alligators',
+    question: 'Why do American alligators bellow?',
+    options: ['To claim territory and find mates', 'To call their food', 'Because they are in pain', 'To scare away flies'],
+    answer: 'To claim territory and find mates',
+    funFact: 'They bellow all year, but most during the breeding season.',
+    source: wiki('American_alligator'),
+    evidence: 'american alligators bellow to declare territory'
+  },
+  {
+    id: 'crocodilians-k07',
+    level: 'easy',
+    topic: 'Alligators',
+    question: 'Where does a female American alligator lay her eggs?',
+    options: ['In a nest she builds from plants, sticks, leaves and mud', 'Loose in the water', 'Inside a hollow tree', 'In a burrow under the riverbed'],
+    answer: 'In a nest she builds from plants, sticks, leaves and mud',
+    funFact: 'The nest is built in a sheltered spot on land near water.',
+    source: wiki('American_alligator'),
+    evidence: 'eggs are laid in a nest of vegetation, sticks, leaves, and mud'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'crocodilians-m01',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'Do crocodiles really shed tears while they eat?',
+    options: ['Yes, they do', 'No, it is only a saying', 'Only baby crocodiles do', 'Only when they are in salt water'],
+    answer: 'Yes, they do',
+    funFact: 'The tears are not a sign of sadness, despite the saying "crocodile tears."',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 20'
+  },
+  {
+    id: 'crocodilians-m02',
+    level: 'intermediate',
+    topic: 'Diet',
+    question: 'Crocodiles cannot chew. What do they swallow to help grind up food in their stomachs?',
+    options: ['Stones', 'Sticks', 'Seashells', 'Their own teeth'],
+    answer: 'Stones',
+    funFact: 'The stones may also make them feel less hungry and help them dive deeper.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 20'
   }
 ];

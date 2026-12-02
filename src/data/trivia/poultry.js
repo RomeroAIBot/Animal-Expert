@@ -212,5 +212,41 @@ export const poultryQuestions = [
     funFact: 'They also eat locusts and scorpions.',
     source: wiki('Guineafowl'),
     evidence: 'they play a pivotal role in the control of ticks, flies, locusts, scorpions'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'poultry-k01',
+    level: 'intermediate',
+    topic: 'Geese',
+    question: 'Which goose is famous for flying at extreme heights over the Himalayas when it migrates?',
+    options: ['Bar-headed goose', 'Canada goose', 'Snow goose', 'Greylag goose'],
+    answer: 'Bar-headed goose',
+    funFact: 'It spends the summer at high-altitude lakes in central Asia.',
+    source: wiki('Bar-headed_goose'),
+    evidence: 'known for the extreme altitudes it reaches when migrating across the himalayas'
+  },
+  {
+    id: 'poultry-k02',
+    level: 'easy',
+    topic: 'Geese',
+    question: 'How did the bar-headed goose get its name?',
+    options: ['Black bars on its white head', 'It nests on sandbars', 'Its loud, bar-like honk', 'A bar of colour on each wing'],
+    answer: 'Black bars on its white head',
+    funFact: 'The bars make it easy to tell from other grey geese.',
+    source: wiki('Bar-headed_goose'),
+    evidence: 'by the black bars on its otherwise white head'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'poultry-m01',
+    level: 'intermediate',
+    topic: 'Turkeys',
+    question: 'The bare head of a wild turkey can change between which colours, depending on its mood?',
+    options: ['Red, white and blue', 'Green and yellow', 'Black and orange', 'Pink and purple'],
+    answer: 'Red, white and blue',
+    funFact: 'Turkeys have no feathers on their heads, so the colour of the skin shows clearly.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 85'
   }
 ];

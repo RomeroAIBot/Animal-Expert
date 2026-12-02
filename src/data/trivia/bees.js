@@ -294,5 +294,206 @@ export const beeQuestions = [
     funFact: 'It comes from glands in the heads of nurse bees. Larvae raised in queen cells are fed large amounts of it.',
     source: wiki('Royal_jelly'),
     evidence: 'fed to all larvae in the colony, regardless of sex or caste'
+  },
+
+  // Added December 2026: more easy questions so daily games repeat less. Facts checked against Wikipedia.
+  {
+    id: 'bees-s01',
+    level: 'easy',
+    topic: 'Honey bees',
+    question: 'What shape are the cells of a honeycomb?',
+    options: ['Six-sided (hexagons)', 'Round', 'Square', 'Triangular'],
+    answer: 'Six-sided (hexagons)',
+    funFact: 'The cells are made of beeswax and packed tightly together.',
+    source: wiki('Beehive'),
+    evidence: 'hexagonal prismatic cells made of beeswax, called a honeycomb'
+  },
+  {
+    id: 'bees-s02',
+    level: 'easy',
+    topic: 'Honey bees',
+    question: 'What happens to honey that is stored properly?',
+    options: ['It does not spoil', 'It turns to vinegar within a month', 'It goes mouldy within a week', 'It slowly turns back into nectar'],
+    answer: 'It does not spoil',
+    funFact: 'Honey found by archaeologists has proved edible even after thousands of years.',
+    source: wiki('Honey'),
+    evidence: 'when properly stored, honey therefore does not spoil'
+  },
+  {
+    id: 'bees-s03',
+    level: 'easy',
+    topic: 'Honey bees',
+    question: 'In a honey bee colony, which bee lays all the eggs?',
+    options: ['The queen', 'The workers', 'The drones', 'Every bee takes turns'],
+    answer: 'The queen',
+    funFact: 'The queen is the only fertile female in the colony.',
+    source: wiki('Western_honey_bee'),
+    evidence: 'the only fertile female, lays all the eggs'
+  },
+  {
+    id: 'bees-s04',
+    level: 'easy',
+    topic: 'Beekeeping',
+    question: 'Since ancient Egypt, what have beekeepers blown into hives while taking out honeycomb?',
+    options: ['Smoke', 'Water', 'Sugar', 'Flour'],
+    answer: 'Smoke',
+    funFact: 'An Egyptian temple wall from before 2422 BC shows workers doing this.',
+    source: wiki('Beehive'),
+    evidence: 'depict workers blowing smoke into hives'
+  },
+  {
+    id: 'bees-s05',
+    level: 'easy',
+    topic: 'Bumblebees',
+    question: 'How do bumblebee colonies compare with honey bee colonies?',
+    options: ['They are smaller', 'They are much bigger', 'They are exactly the same size', 'Bumblebees never live in colonies'],
+    answer: 'They are smaller',
+    funFact: 'A bumblebee nest can have as few as 50 bees.',
+    source: wiki('Bumblebee'),
+    evidence: 'the colonies are smaller than those of honey bees'
+  },
+  {
+    id: 'bees-s06',
+    level: 'intermediate',
+    topic: 'Honey bees',
+    question: 'How many years does a honey bee queen usually live?',
+    options: ['Three to five', 'Less than one', 'Ten to fifteen', 'Twenty or more'],
+    answer: 'Three to five',
+    funFact: 'Some queens of the German honey bee have lived up to eight years.',
+    source: wiki('Western_honey_bee'),
+    evidence: 'the average lifespan of a queen in most subspecies is three to five years'
+  },
+  {
+    id: 'bees-s07',
+    level: 'intermediate',
+    topic: 'Honey bees',
+    question: 'At which time of year do honey bee colonies most often swarm?',
+    options: ['Spring', 'Midwinter', 'Late autumn', 'Only every few years, in any season'],
+    answer: 'Spring',
+    funFact: 'A swarm only has the honey its bees carry, so it must find a new home fast.',
+    source: wiki('Swarming_(honey_bee)'),
+    evidence: 'swarming is mainly a spring phenomenon'
+  },
+  {
+    id: 'bees-s08',
+    level: 'intermediate',
+    topic: 'Honey bees',
+    question: 'About how many bees can a healthy honey bee hive hold in midsummer?',
+    options: ['40,000 to 80,000', '400 to 800', '4,000 to 8,000', 'Several million'],
+    answer: '40,000 to 80,000',
+    funFact: 'Workers gather extra pollen and nectar through the summer as food for the cold season.',
+    source: wiki('Western_honey_bee'),
+    evidence: 'as high as 40,000 to 80,000 bees'
+  },
+  {
+    id: 'bees-s09',
+    level: 'intermediate',
+    topic: 'Ants',
+    question: 'Most worker ants in a colony are what?',
+    options: ['Sterile, wingless females', 'Winged males', 'Young queens', 'Males and females in equal numbers'],
+    answer: 'Sterile, wingless females',
+    funFact: 'Colonies can also have soldiers and other specialised groups.',
+    source: wiki('Ant'),
+    evidence: 'sterile, wingless females, most of which are workers'
+  },
+  {
+    id: 'bees-s10',
+    level: 'intermediate',
+    topic: 'Ants',
+    question: 'How large can ant supercolonies grow?',
+    options: ['Hundreds of millions of ants', 'About a hundred ants', 'About ten thousand ants', 'Exactly one million ants'],
+    answer: 'Hundreds of millions of ants',
+    funFact: 'Smaller colonies may have just a few dozen ants living in a small natural cavity.',
+    source: wiki('Ant'),
+    evidence: 'they reach hundreds of millions of individuals in super colonies'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'bees-k01',
+    level: 'intermediate',
+    topic: 'Ants',
+    question: 'How does the exploding ant of Southeast Asia, Colobopsis explodens, defend its colony?',
+    options: ['Workers burst open, smothering enemies in toxic goo', 'It sprays acid from its jaws', 'It plays dead until the enemy leaves', 'It stings with a barbed stinger'],
+    answer: 'Workers burst open, smothering enemies in toxic goo',
+    funFact: 'Before it had a scientific name it was nicknamed "yellow goo" after the bright fluid.',
+    source: wiki('Colobopsis_explodens'),
+    evidence: 'workers exploding in self-defense'
+  },
+  {
+    id: 'bees-k02',
+    level: 'intermediate',
+    topic: 'Honey bees',
+    question: 'The alarm scent a honey bee releases when it stings smells like which fruit?',
+    options: ['Banana', 'Lemon', 'Strawberry', 'Coconut'],
+    answer: 'Banana',
+    funFact: 'The chemical, isoamyl acetate, is also used as artificial banana flavour. It calls other bees to sting.',
+    source: wiki('Isoamyl_acetate'),
+    evidence: 'released by a honey bee\'s sting apparatus where it serves as a pheromone beacon'
+  },
+  {
+    id: 'bees-k03',
+    level: 'intermediate',
+    topic: 'Honey bees',
+    question: 'Why do more honey bees attack the spot where a stinger is left in the skin?',
+    options: ['The torn-off stinger keeps releasing alarm scent', 'They want to pull the stinger back out', 'The stinger buzzes and calls them', 'They smell honey on it'],
+    answer: 'The torn-off stinger keeps releasing alarm scent',
+    funFact: 'The gland that makes the alarm scent is part of the sting apparatus.',
+    source: wiki('Honey_bee'),
+    evidence: 'the embedded stinger continues to emit additional alarm pheromones'
+  },
+  {
+    id: 'bees-k04',
+    level: 'easy',
+    topic: 'Wasps',
+    question: 'Potter wasps are named for what?',
+    options: ['Their pot-shaped mud nests', 'Their clay-coloured bodies', 'Their habit of living in flower pots', 'The buzzing sound they make'],
+    answer: 'Their pot-shaped mud nests',
+    funFact: 'The female mixes soil with water and saliva into mud balls to build the nest, then stocks it with food for her young.',
+    source: wiki('Potter_wasp'),
+    evidence: 'derives from the shape of the mud nests'
+  },
+  {
+    id: 'bees-k05',
+    level: 'difficult',
+    topic: 'Bees',
+    question: 'Solitary bees in Central and South America have been seen drinking what from caimans and turtles?',
+    options: ['Tears from their eyes', 'Blood from their wounds', 'Water from their shells', 'Saliva from their mouths'],
+    answer: 'Tears from their eyes',
+    funFact: 'Feeding on tears is called lachryphagy. The insects are after salt and protein.',
+    source: wiki('Lachryphagy'),
+    evidence: 'have been observed drinking the ocular secretions of reptile species'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'bees-m01',
+    level: 'easy',
+    topic: 'Ants',
+    question: 'Up to how long can a queen ant live?',
+    options: ['30 years', '3 weeks', '1 year', '100 years'],
+    answer: '30 years',
+    funFact: 'That makes queen ants some of the longest-lived insects on Earth.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 63'
+  },
+  {
+    id: 'bees-m02',
+    level: 'intermediate',
+    topic: 'Honey',
+    question: 'Bees must visit about how many flowers to make 1 kilogram (2 pounds) of honey?',
+    options: ['More than 4 million', 'About 400', 'About 4,000', 'About 40,000'],
+    answer: 'More than 4 million',
+    funFact: 'All that work is worth keeping: stored properly, honey never goes bad.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 91'
+  },
+  {
+    id: 'bees-m03',
+    level: 'intermediate',
+    topic: 'Honey bees',
+    question: 'Until the late 1600s, what did people call the queen bee?',
+    options: ['The king', 'The mother', 'The captain', 'The emperor'],
+    answer: 'The king',
+    funFact: 'Scientists then had to admit that the leader of the hive is in fact a female.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 91'
   }
 ];

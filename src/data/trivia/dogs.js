@@ -43,8 +43,8 @@ export const dogQuestions = [
     answer: 'Variable ratio',
     funFact:
       'The reward comes after an unpredictable number of responses, so the dog keeps trying, much like a person at a slot machine.',
-    source: 'https://en.wikipedia.org/wiki/Reinforcement',
-    evidence: 'the variable ratio schedule produces both the highest rate of responding and the greatest resistance to extinction'
+    source: 'https://en.wikipedia.org/wiki/Reinforcement_(psychology)',
+    evidence: 'variable ratio: rapid, steady rate of responding; most resistant to extinction'
   },
   {
     id: 'dogs-0011',
@@ -1079,13 +1079,13 @@ export const dogQuestions = [
     id: 'dogs-0137',
     replaces: 'imported-dogs-0137',
     topic: 'Breeds',
-    question: 'The Jindo is a national treasure of which country?',
+    question: 'The Jindo dog is protected as a Natural Monument (natural treasure) of which country?',
     options: ['South Korea', 'Japan', 'China', 'Taiwan'],
     answer: 'South Korea',
     funFact:
-      'It comes from Jindo Island and is famous for loyalty: stories tell of Jindos traveling hundreds of kilometers to return home.',
+      'It comes from Jindo Island and is famous for its loyalty. Only dogs born on the island can be officially registered as Jindos.',
     source: 'https://en.wikipedia.org/wiki/Korean_Jindo',
-    evidence: 'one of south korea\'s national treasures'
+    evidence: 'it is one of south korea\'s natural monuments'
   },
   {
     id: 'dogs-0138',
@@ -2629,6 +2629,30 @@ export const dogQuestions = [
     funFact: 'That is a little warmer than a person, which is why a dog feels warm to cuddle.',
     source: 'https://www.merckvetmanual.com/special-subjects/reference-guides/normal-rectal-temperature-ranges',
     evidence: 'dog 37.5–39.2 99.5–102.5'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'dogs-k01',
+    level: 'easy',
+    topic: 'Pets',
+    question: 'Which is the most popular pet in the United States?',
+    options: ['The dog', 'The cat', 'The goldfish', 'The hamster'],
+    answer: 'The dog',
+    funFact: 'Dogs live in roughly a third or more of American homes.',
+    source: 'https://en.wikipedia.org/wiki/Dog',
+    evidence: 'the most popular pet in the united states, present in 34-40% of households'
+  },
+  {
+    id: 'dogs-k02',
+    level: 'intermediate',
+    topic: 'Breeds',
+    question: 'The Peruvian Hairless Dog, also called the Peruvian Inca Orchid, holds which distinction?',
+    options: ['It is the only living dog breed native to Peru', 'It is the oldest breed in the world', 'It is the tallest hairless breed', 'It was bred by the Aztecs'],
+    answer: 'It is the only living dog breed native to Peru',
+    funFact: 'Hairless dogs are linked with the ancient Andean civilizations, and coated puppies can also be born.',
+    source: 'https://en.wikipedia.org/wiki/Peruvian_Hairless_Dog',
+    evidence: 'the only living breed of dog indigenous to peru'
   }
 ];
 

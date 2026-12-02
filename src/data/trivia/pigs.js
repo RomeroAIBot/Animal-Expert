@@ -387,5 +387,196 @@ export const pigQuestions = [
     funFact: 'Sows also grunt at slow, regular intervals while their piglets nurse.',
     source: wiki('Oink'),
     evidence: 'oink commonly refers to the sound made by a pig'
+  },
+
+  // Added December 2026: more easy questions so daily games repeat less. Facts checked against Wikipedia.
+  {
+    id: 'pigs-s01',
+    level: 'easy',
+    topic: 'Uses',
+    question: 'What is the meat of a pig called?',
+    options: ['Pork', 'Beef', 'Mutton', 'Venison'],
+    answer: 'Pork',
+    funFact: 'Pork is often cured as bacon.',
+    source: wiki('Pig'),
+    evidence: 'their meat, which is called pork'
+  },
+  {
+    id: 'pigs-s02',
+    level: 'easy',
+    topic: 'Uses',
+    question: 'Which country produces the most pork in the world?',
+    options: ['China', 'Canada', 'Egypt', 'Iceland'],
+    answer: 'China',
+    funFact: 'The European Union and the United States come next.',
+    source: wiki('Pig'),
+    evidence: 'china is the world\'s largest pork producer'
+  },
+  {
+    id: 'pigs-s03',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'How many hoofed toes does a pig have on each foot?',
+    options: ['Four', 'One', 'Two', 'Five'],
+    answer: 'Four',
+    funFact: 'The two big middle toes carry most of the weight; the outer two help on soft ground.',
+    source: wiki('Pig'),
+    evidence: 'there are four hoofed toes on each foot'
+  },
+  {
+    id: 'pigs-s04',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'In male pigs, the canine teeth can grow into what?',
+    options: ['Tusks', 'Antlers', 'Horns', 'Fangs that fall out each year'],
+    answer: 'Tusks',
+    funFact: 'The tusks keep growing and are sharpened by grinding against each other.',
+    source: wiki('Pig'),
+    evidence: 'the canine teeth can form tusks'
+  },
+  {
+    id: 'pigs-s05',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'Pigs are about as intelligent as which animal?',
+    options: ['Dogs', 'Goldfish', 'Earthworms', 'Snails'],
+    answer: 'Dogs',
+    funFact: 'Pigs can solve mazes and learn a simple language of symbols.',
+    source: wiki('Pig'),
+    evidence: 'roughly on par with dogs'
+  },
+  {
+    id: 'pigs-s06',
+    level: 'easy',
+    topic: 'Senses',
+    question: 'In Europe, trained pigs are used to sniff out which underground food?',
+    options: ['Truffles', 'Potatoes', 'Carrots', 'Peanuts'],
+    answer: 'Truffles',
+    funFact: 'Pigs have more smell-receptor genes than dogs.',
+    source: wiki('Pig'),
+    evidence: 'trained pigs find underground truffles'
+  },
+  {
+    id: 'pigs-s07',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'What can pigs recognize themselves in?',
+    options: ['A mirror', 'A photograph only', 'A painting', 'Nothing at all'],
+    answer: 'A mirror',
+    funFact: 'Pigs also tell each other apart as individuals and have good long-term memory.',
+    source: wiki('Pig'),
+    evidence: 'they display self-recognition in a mirror'
+  },
+  {
+    id: 'pigs-s08',
+    level: 'easy',
+    topic: 'Reproduction',
+    question: 'What does a sow build just before she gives birth?',
+    options: ['A nest', 'A burrow with tunnels', 'A dam', 'Nothing at all'],
+    answer: 'A nest',
+    funFact: 'She piles up twigs and leaves, softer in the middle, and gives birth lying down.',
+    source: wiki('Pig'),
+    evidence: 'a characteristic of pigs which they share with carnivores is nest-building'
+  },
+  {
+    id: 'pigs-s09',
+    level: 'easy',
+    topic: 'Reproduction',
+    question: 'Piglets are born with what, which they use to fight over the best teats?',
+    options: ['Sharp teeth', 'Horns', 'Claws', 'Hard shells'],
+    answer: 'Sharp teeth',
+    funFact: 'The front teats give more milk, and each piglet soon keeps to its own teat.',
+    source: wiki('Pig'),
+    evidence: 'the piglets are born with sharp teeth'
+  },
+  {
+    id: 'pigs-s10',
+    level: 'easy',
+    topic: 'History',
+    question: 'Which wild animal is the ancestor of the domestic pig?',
+    options: ['The wild boar', 'The warthog', 'The hippopotamus', 'The capybara'],
+    answer: 'The wild boar',
+    funFact: 'Pigs were domesticated twice: in the Near East and, separately, in China.',
+    source: wiki('Pig'),
+    evidence: 'pigs were domesticated from wild boar'
+  },
+  {
+    id: 'pigs-s11',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'What is it called when a pig nudges and digs into the ground with its snout?',
+    options: ['Rooting', 'Grazing', 'Pecking', 'Browsing'],
+    answer: 'Rooting',
+    funFact: 'It is also a comfort behavior and a way pigs communicate.',
+    source: wiki('Pig'),
+    evidence: 'rooting is an instinctual comforting behaviour in pigs'
+  },
+  {
+    id: 'pigs-s12',
+    level: 'easy',
+    topic: 'Breeds',
+    question: 'The pot-bellied pig is a small traditional breed from which country?',
+    options: ['Vietnam', 'Norway', 'Mexico', 'Ireland'],
+    answer: 'Vietnam',
+    funFact: 'In Vietnam the breed is called the I pig, and it is now endangered there.',
+    source: wiki('Pot-bellied_pig'),
+    evidence: 'an endangered traditional vietnamese breed of small domestic pig'
+  },
+  {
+    id: 'pigs-s13',
+    level: 'intermediate',
+    topic: 'Senses',
+    question: 'About how wide is a pig\'s panoramic field of vision?',
+    options: ['310 degrees', '90 degrees', '180 degrees', '360 degrees'],
+    answer: '310 degrees',
+    funFact: 'Pigs have at least some color vision, with cones sensitive to blue and green.',
+    source: wiki('Pig'),
+    evidence: 'panoramic vision of approximately 310°'
+  },
+  {
+    id: 'pigs-s14',
+    level: 'intermediate',
+    topic: 'Biology',
+    question: 'How many teeth does an adult pig have?',
+    options: ['44', '20', '32', '60'],
+    answer: '44',
+    funFact: 'The rear teeth are built for crushing.',
+    source: wiki('Pig'),
+    evidence: 'giving a total of 44 teeth'
+  },
+  {
+    id: 'pigs-s15',
+    level: 'intermediate',
+    topic: 'Behavior',
+    question: 'Where pigs can roam freely, about how far do they walk each day?',
+    options: ['About 4 km (2.5 miles)', 'About 40 metres', 'About 40 km (25 miles)', 'They hardly move at all'],
+    answer: 'About 4 km (2.5 miles)',
+    funFact: 'They scavenge within a home range of around one hectare.',
+    source: wiki('Pig'),
+    evidence: 'they walk roughly 4 km (2.5 mi) daily'
+  },
+  {
+    id: 'pigs-s16',
+    level: 'intermediate',
+    topic: 'Senses',
+    question: 'Why have dogs been replacing pigs as truffle hunters?',
+    options: ['Pigs tend to eat the truffles they find', 'Pigs cannot smell truffles', 'Truffles are poisonous to pigs', 'Pigs are afraid of forests'],
+    answer: 'Pigs tend to eat the truffles they find',
+    funFact: 'A dog can be trained just to point to the spot, so the truffle is dug up more carefully.',
+    source: wiki('Truffle_hog'),
+    evidence: 'no motivation to eat the truffles themselves'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'pigs-k01',
+    level: 'difficult',
+    topic: 'Wild boar',
+    question: 'By 2010, wild boars wandering into town had caused problems in at least how many cities?',
+    options: ['44 cities in 15 countries', '4 cities in 1 country', '400 cities in 50 countries', 'None; they avoid people'],
+    answer: '44 cities in 15 countries',
+    funFact: 'Boars that live near towns can be up to 35% heavier than forest boars.',
+    source: wiki('Wild_boar'),
+    evidence: 'at least 44 cities in 15 countries'
   }
 ];

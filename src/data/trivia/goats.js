@@ -297,5 +297,194 @@ export const goatQuestions = [
     funFact: 'They are so agile and good at balancing that they are notorious for escaping their pens.',
     source: wiki('Goat'),
     evidence: 'the only ruminant to regularly climb trees'
+  },
+
+  // Added December 2026: more easy questions so daily games repeat less. Facts checked against Wikipedia.
+  {
+    id: 'goats-s01',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'What shape are the pupils of a goat\'s eyes?',
+    options: ['Horizontal slits', 'Round, like a person\'s', 'Vertical slits, like a cat\'s', 'Star-shaped'],
+    answer: 'Horizontal slits',
+    funFact: 'The wide, sideways pupils give goats a broad view of their surroundings.',
+    source: wiki('Goat'),
+    evidence: 'goats have horizontal, slit-shaped pupils'
+  },
+  {
+    id: 'goats-s02',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'How many chambers does a goat\'s stomach have?',
+    options: ['Four', 'One', 'Two', 'Six'],
+    answer: 'Four',
+    funFact: 'The four parts are the rumen, reticulum, omasum and abomasum, as in other ruminants.',
+    source: wiki('Goat'),
+    evidence: 'they have a four-chambered stomach'
+  },
+  {
+    id: 'goats-s03',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'How many teats does a female goat\'s udder usually have?',
+    options: ['Two', 'Four', 'Six', 'Eight'],
+    answer: 'Two',
+    funFact: 'Cows have four. The Boer goat is an exception and sometimes has up to eight.',
+    source: wiki('Goat'),
+    evidence: 'the females have an udder consisting of two teats'
+  },
+  {
+    id: 'goats-s04',
+    level: 'easy',
+    topic: 'Diet',
+    question: 'Cattle and sheep are grazers. What kind of eaters are goats?',
+    options: ['Browsers', 'Grazers too', 'Meat eaters', 'Fruit eaters only'],
+    answer: 'Browsers',
+    funFact: 'Their curiosity means they will taste almost anything that looks like plant matter, even cardboard and paper.',
+    source: wiki('Goat'),
+    evidence: 'they are browsing animals, not grazers like cattle and sheep'
+  },
+  {
+    id: 'goats-s05',
+    level: 'easy',
+    topic: 'Husbandry',
+    question: 'What is a castrated male goat called?',
+    options: ['A wether', 'A buck', 'A kid', 'A doe'],
+    answer: 'A wether',
+    funFact: 'Uncastrated males are bucks, or billies.',
+    source: wiki('Goat'),
+    evidence: 'castrated males are called wethers'
+  },
+  {
+    id: 'goats-s06',
+    level: 'easy',
+    topic: 'Reproduction',
+    question: 'How many kids does a goat most often have at one birth?',
+    options: ['Twins', 'One', 'Five', 'Ten'],
+    answer: 'Twins',
+    funFact: 'Singles and triplets are also common, and even quintuplets happen now and then.',
+    source: wiki('Goat'),
+    evidence: 'twins are the usual result'
+  },
+  {
+    id: 'goats-s07',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'About how long do goats usually live?',
+    options: ['15 to 18 years', '2 to 3 years', '5 to 6 years', '40 to 50 years'],
+    answer: '15 to 18 years',
+    funFact: 'One goat was reported to reach the age of 24.',
+    source: wiki('Goat'),
+    evidence: 'life expectancy for goats is between 15 and 18 years'
+  },
+  {
+    id: 'goats-s08',
+    level: 'easy',
+    topic: 'History',
+    question: 'Goats were among the first animals people domesticated. In which modern country did this happen, about 10,000 years ago?',
+    options: ['Iran', 'Brazil', 'Australia', 'Canada'],
+    answer: 'Iran',
+    funFact: 'The earliest remains of domesticated goats were found at Ganj Dareh in Iran.',
+    source: wiki('Goat'),
+    evidence: 'in iran around 10,000 years ago'
+  },
+  {
+    id: 'goats-s09',
+    level: 'easy',
+    topic: 'Population',
+    question: 'Which country has the most goats?',
+    options: ['India', 'Iceland', 'Japan', 'Chile'],
+    answer: 'India',
+    funFact: 'There are more than a billion goats in the world; China and Nigeria come after India.',
+    source: wiki('Goat'),
+    evidence: 'india (211 million)'
+  },
+  {
+    id: 'goats-s10',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'Which farm animal is the goat\'s closest relative?',
+    options: ['The sheep', 'The pig', 'The horse', 'The chicken'],
+    answer: 'The sheep',
+    funFact: 'They belong to the same subfamily, but hybrids are rare and always infertile.',
+    source: wiki('Goat'),
+    evidence: 'is closely related to the sheep'
+  },
+  {
+    id: 'goats-s11',
+    level: 'easy',
+    topic: 'Uses',
+    question: 'Why do some people hire herds of goats?',
+    options: ['To clear unwanted plants', 'To guard houses', 'To pull ploughs', 'To catch mice'],
+    answer: 'To clear unwanted plants',
+    funFact: 'Goats have been described as "eating machines" and are used to clear brush in North America.',
+    source: wiki('Goat'),
+    evidence: 'goats have been used by humans to clear unwanted vegetation for centuries'
+  },
+  {
+    id: 'goats-s12',
+    level: 'easy',
+    topic: 'Breeds',
+    question: 'What may happen to a fainting goat when it is startled?',
+    options: ['Its muscles stiffen and it may fall over', 'It sneezes loudly', 'It changes colour', 'It falls asleep for hours'],
+    answer: 'Its muscles stiffen and it may fall over',
+    funFact: 'The condition is inherited and is called myotonia congenita.',
+    source: wiki('Myotonic_goat'),
+    evidence: 'may cause it to stiffen or fall over when excited or startled'
+  },
+  {
+    id: 'goats-s13',
+    level: 'intermediate',
+    topic: 'Breeds',
+    question: 'Fainting goats were first brought to which US state in the 1880s?',
+    options: ['Tennessee', 'Alaska', 'Maine', 'Hawaii'],
+    answer: 'Tennessee',
+    funFact: 'This is why the breed is also called the Tennessee fainting goat.',
+    source: wiki('Myotonic_goat'),
+    evidence: 'first brought to marshall county, tennessee, in the 1880s'
+  },
+  {
+    id: 'goats-s14',
+    level: 'intermediate',
+    topic: 'Biology',
+    question: 'What are a goat\'s horns made of?',
+    options: ['Living bone covered in keratin', 'Solid keratin, like hair', 'Cartilage only', 'Dead bone that is shed every year'],
+    answer: 'Living bone covered in keratin',
+    funFact: 'Goats use their horns for defense, dominance, territory and even to help control body heat.',
+    source: wiki('Goat'),
+    evidence: 'their horns are made of living bone surrounded by keratin'
+  },
+  {
+    id: 'goats-s15',
+    level: 'intermediate',
+    topic: 'Uses',
+    question: 'In France, goat cheese is known by what name?',
+    options: ['Chèvre', 'Brie', 'Camembert', 'Roquefort'],
+    answer: 'Chèvre',
+    funFact: 'Goats produce about 2% of the world\'s milk.',
+    source: wiki('Goat_milk'),
+    evidence: 'fromage de chèvre'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'goats-m01',
+    level: 'intermediate',
+    topic: 'Behavior',
+    question: 'Like people, goats can have what in their voices, depending on where they are from?',
+    options: ['Accents', 'Rhymes', 'Echoes', 'Lisps'],
+    answer: 'Accents',
+    funFact: 'Goats are social animals, and their calls are one way they keep in touch with their herd.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 80'
+  },
+  {
+    id: 'goats-m02',
+    level: 'intermediate',
+    topic: 'Behavior',
+    question: 'Why do male goats pee on their own heads?',
+    options: ['To smell more attractive to females', 'To cool down on hot days', 'To keep flies away', 'To clean their horns'],
+    answer: 'To smell more attractive to females',
+    funFact: 'This is why billy goats are famous for their strong smell.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 81'
   }
 ];
