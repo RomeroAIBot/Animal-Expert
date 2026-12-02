@@ -948,6 +948,230 @@ export const horseQuestions = [
     funFact: 'Calling every young horse a colt is a common mistake; a young female is a filly.',
     source: 'https://en.wikipedia.org/wiki/Horse',
     evidence: 'colt a male horse under the age of four'
+  },
+
+  // Added December 2026: more easy questions so daily games repeat less. Facts checked against Wikipedia.
+  {
+    id: 'horse-s01',
+    level: 'easy',
+    topic: 'Terms',
+    question: 'What is an adult female horse called?',
+    options: ['A mare', 'A stallion', 'A gelding', 'A colt'],
+    answer: 'A mare',
+    funFact: 'Mares carry their young for about 11 months.',
+    source: wiki('Horse'),
+    evidence: 'female horses, called mares'
+  },
+  {
+    id: 'horse-s02',
+    level: 'easy',
+    topic: 'Terms',
+    question: 'What is a baby horse called?',
+    options: ['A foal', 'A calf', 'A kid', 'A cub'],
+    answer: 'A foal',
+    funFact: 'Foals can stand and run soon after birth.',
+    source: wiki('Horse'),
+    evidence: 'a young horse, called a foal'
+  },
+  {
+    id: 'horse-s03',
+    level: 'easy',
+    topic: 'Terms',
+    question: 'What is a young female horse called?',
+    options: ['A filly', 'A colt', 'A gelding', 'A stallion'],
+    answer: 'A filly',
+    funFact: 'A young male is a colt. The terms are used until the horse is three or four.',
+    source: wiki('Foal'),
+    evidence: 'filly for a female foal'
+  },
+  {
+    id: 'horse-s04',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'How soon after birth can a foal stand and run?',
+    options: ['Shortly after birth', 'After about a month', 'After about six months', 'Only once it is a year old'],
+    answer: 'Shortly after birth',
+    funFact: 'As prey animals, horses need their young to keep up with the herd.',
+    source: wiki('Horse'),
+    evidence: 'can stand and run shortly following birth'
+  },
+  {
+    id: 'horse-s05',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'What makes a newborn foal easy to tell apart from an adult horse?',
+    options: ['Its very long legs and slim body', 'Its short legs and round body', 'Its spotted coat', 'Its lack of a tail'],
+    answer: 'Its very long legs and slim body',
+    funFact: 'Pony foals have proportionally long legs too.',
+    source: wiki('Foal'),
+    evidence: 'their extremely long legs and small, slim bodies'
+  },
+  {
+    id: 'horse-s06',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'How do horses sleep?',
+    options: ['Both standing up and lying down', 'Only lying down', 'Only standing up', 'Hanging their heads in water'],
+    answer: 'Both standing up and lying down',
+    funFact: 'Younger horses sleep much more than adults.',
+    source: wiki('Horse'),
+    evidence: 'horses are able to sleep both standing up and lying down'
+  },
+  {
+    id: 'horse-s07',
+    level: 'easy',
+    topic: 'Diet',
+    question: 'Horses are herbivores. What is their natural diet mainly made of?',
+    options: ['Grasses and other plants', 'Insects and grubs', 'Small fish and frogs', 'Seeds only'],
+    answer: 'Grasses and other plants',
+    funFact: 'Horses eat steadily throughout the day rather than in a few big meals.',
+    source: wiki('Horse'),
+    evidence: 'horses are herbivores with a digestive system adapted to a forage diet of grasses'
+  },
+  {
+    id: 'horse-s08',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'Who usually leads a herd of horses?',
+    options: ['A dominant mare', 'The youngest foal', 'A gelding', 'Whichever horse is tallest'],
+    answer: 'A dominant mare',
+    funFact: 'Horses are herd animals with a clear ranking.',
+    source: wiki('Horse'),
+    evidence: 'led by a dominant individual, usually a mare'
+  },
+  {
+    id: 'horse-s09',
+    level: 'easy',
+    topic: 'Biology',
+    question: 'How many toes does a modern horse have on each foot?',
+    options: ['One', 'Two', 'Three', 'Five'],
+    answer: 'One',
+    funFact: 'Its distant ancestors had several toes on each foot.',
+    source: wiki('Horse'),
+    evidence: 'one-toed, hoofed mammal'
+  },
+  {
+    id: 'horse-s10',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'Which of these is a sound horses make?',
+    options: ['A whinny', 'A bleat', 'An oink', 'A cluck'],
+    answer: 'A whinny',
+    funFact: 'Horses also nicker, groom each other and use body language.',
+    source: wiki('Horse'),
+    evidence: 'vocalizations such as nickering or whinnying'
+  },
+  {
+    id: 'horse-s11',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'What is a horse\'s first reaction to a threat, as a prey animal?',
+    options: ['To startle and usually run away', 'To lie down and play dead', 'To dig a hole', 'To climb something high'],
+    answer: 'To startle and usually run away',
+    funFact: 'Horses will stand and fight if they cannot flee or if their young are threatened.',
+    source: wiki('Horse'),
+    evidence: 'their first reaction to a threat is to startle and usually flee'
+  },
+  {
+    id: 'horse-s12',
+    level: 'easy',
+    topic: 'Terms',
+    question: 'A mule is a cross between a male donkey and which animal?',
+    options: ['A female horse', 'A female zebra', 'A cow', 'A camel'],
+    answer: 'A female horse',
+    funFact: 'A hinny is the reverse: a stallion crossed with a female donkey.',
+    source: wiki('Horse'),
+    evidence: 'male donkey) and a mare'
+  },
+  {
+    id: 'horse-s13',
+    level: 'intermediate',
+    topic: 'Biology',
+    question: 'What is the soft, triangular pad in the middle of the underside of a horse\'s hoof called?',
+    options: ['The frog', 'The toad', 'The cushion', 'The heel bulb'],
+    answer: 'The frog',
+    funFact: 'It sits between the heels and is elastic and springy.',
+    source: wiki('Horse_hoof'),
+    evidence: 'the triangular frog occupies the center area'
+  },
+  {
+    id: 'horse-s14',
+    level: 'intermediate',
+    topic: 'History',
+    question: 'What was the small, many-toed early ancestor of the horse called?',
+    options: ['Eohippus', 'Triceratops', 'Mammoth', 'Smilodon'],
+    answer: 'Eohippus',
+    funFact: 'Horses evolved over 45 to 55 million years, first in North America.',
+    source: wiki('Horse'),
+    evidence: 'a small multi-toed creature, eohippus'
+  },
+  {
+    id: 'horse-s15',
+    level: 'intermediate',
+    topic: 'Breeds',
+    question: 'Which is the only wild horse subspecies that survives today?',
+    options: ['Przewalski\'s horse', 'The Mustang', 'The Brumby', 'The tarpan'],
+    answer: 'Przewalski\'s horse',
+    funFact: 'Most so-called wild horses, like Mustangs, are really feral: descended from domestic horses.',
+    source: wiki('Horse'),
+    evidence: 'only two wild subspecies, the tarpan and the przewalski\'s horse'
+  },
+  {
+    id: 'horse-s16',
+    level: 'intermediate',
+    topic: 'Biology',
+    question: 'At about what age does a horse reach full adult development?',
+    options: ['Five', 'One', 'Ten', 'Fifteen'],
+    answer: 'Five',
+    funFact: 'Horses usually live 25 to 30 years.',
+    source: wiki('Horse'),
+    evidence: 'they reach full adult development by age five'
+  },
+  {
+    id: 'horse-s17',
+    level: 'intermediate',
+    topic: 'Terms',
+    question: 'What is a foal called once it has been weaned?',
+    options: ['A weanling', 'A yearling mare', 'A suckling', 'A gelding'],
+    answer: 'A weanling',
+    funFact: 'A nursing foal is sometimes called a suckling. Most are weaned at five to seven months old.',
+    source: wiki('Horse'),
+    evidence: 'a foal that has been weaned is called a weanling'
+  },
+  {
+    id: 'horse-s18',
+    level: 'intermediate',
+    topic: 'Diet',
+    question: 'Compared with a full-size horse of the same weight, how much hay does a typical pony need?',
+    options: ['About half as much', 'About the same', 'About twice as much', 'Ponies cannot eat hay'],
+    answer: 'About half as much',
+    funFact: 'Ponies come mostly from cold, harsh places and are very hardy, easy keepers.',
+    source: wiki('Pony'),
+    evidence: 'requiring half the hay for their weight as a horse'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'horse-k01',
+    level: 'difficult',
+    topic: 'Health',
+    question: 'Blister beetles crushed into hay can poison horses with which chemical?',
+    options: ['Cantharidin', 'Caffeine', 'Chlorophyll', 'Citric acid'],
+    answer: 'Cantharidin',
+    funFact: 'Crushing hay stalks to help them dry, called conditioning, also crushes any beetles in the field.',
+    source: wiki('Blister_beetle'),
+    evidence: 'contains many species toxic to horses'
+  },
+  {
+    id: 'horse-k02',
+    level: 'intermediate',
+    topic: 'Breeds',
+    question: 'At a British exhibition in 1924, a pair of Shire horses was estimated to pull a starting load of about how much?',
+    options: ['50 tonnes', '5 tonnes', '500 kilograms', '500 tonnes'],
+    answer: '50 tonnes',
+    funFact: 'The pull was too strong for the measuring machine, so the exact number is not known.',
+    source: wiki('Shire_horse'),
+    evidence: 'pulled a starting load equal to 50 tonnes'
   }
 ];
 

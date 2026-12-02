@@ -189,5 +189,208 @@ export const butterflyQuestions = [
     funFact: 'The larvae can also feed on stored foods.',
     source: wiki('Tineola_bisselliella'),
     evidence: 'they can derive nourishment from clothing'
+  },
+
+  // Added December 2026: more easy questions so daily games repeat less. Facts checked against Wikipedia.
+  {
+    id: 'butterflies-s01',
+    level: 'easy',
+    topic: 'Monarchs',
+    question: 'Which colors make up a monarch butterfly\'s wings?',
+    options: ['Black, orange and white', 'Blue, green and yellow', 'Red, purple and pink', 'All white'],
+    answer: 'Black, orange and white',
+    funFact: 'The pattern makes the monarch one of the easiest butterflies to recognize.',
+    source: wiki('Monarch_butterfly'),
+    evidence: 'black, orange, and white pattern'
+  },
+  {
+    id: 'butterflies-s02',
+    level: 'easy',
+    topic: 'Life cycle',
+    question: 'How many stages are there in a butterfly\'s life cycle?',
+    options: ['Four', 'Two', 'Three', 'Six'],
+    answer: 'Four',
+    funFact: 'Egg, caterpillar, pupa and adult: this is called complete metamorphosis.',
+    source: wiki('Butterfly'),
+    evidence: 'their life cycle comprises four stages'
+  },
+  {
+    id: 'butterflies-s03',
+    level: 'easy',
+    topic: 'Anatomy',
+    question: 'What gives butterfly wings their colors?',
+    options: ['Tiny scales', 'Feathers', 'Fur', 'Paint-like spots of oil'],
+    answer: 'Tiny scales',
+    funFact: 'Many blues, greens and shimmering colors come from the scales\' structure rather than pigment.',
+    source: wiki('Butterfly'),
+    evidence: 'these scales give butterfly wings their colour'
+  },
+  {
+    id: 'butterflies-s04',
+    level: 'easy',
+    topic: 'Life cycle',
+    question: 'What do most caterpillars eat?',
+    options: ['Plants, usually leaves', 'Other insects', 'Seeds only', 'Nothing at all'],
+    answer: 'Plants, usually leaves',
+    funFact: 'About 1% of caterpillar species eat insects instead.',
+    source: wiki('Caterpillar'),
+    evidence: 'caterpillars of most species eat plant material (often leaves)'
+  },
+  {
+    id: 'butterflies-s05',
+    level: 'intermediate',
+    topic: 'Behavior',
+    question: 'What do butterflies use to find their way?',
+    options: ['The sun', 'Echoes, like bats', 'The smell of the sea', 'Earthquakes'],
+    answer: 'The sun',
+    funFact: 'Their sun compass adjusts for the time of day.',
+    source: wiki('Butterfly'),
+    evidence: 'butterflies navigate using a time-compensated sun compass'
+  },
+  {
+    id: 'butterflies-s06',
+    level: 'intermediate',
+    topic: 'Species',
+    question: 'The painted lady is found on every continent except which one?',
+    options: ['Antarctica', 'Africa', 'Asia', 'Europe'],
+    answer: 'Antarctica',
+    funFact: 'It is the most widespread of all butterfly species.',
+    source: wiki('Painted_lady'),
+    evidence: 'found on every continent except antarctica'
+  },
+  {
+    id: 'butterflies-s07',
+    level: 'intermediate',
+    topic: 'Moths',
+    question: 'Inchworm caterpillars belong to the family Geometridae. What does "geometrid" mean in Greek?',
+    options: ['Earth-measurer', 'Leaf-eater', 'Slow walker', 'Green worm'],
+    answer: 'Earth-measurer',
+    funFact: 'The name comes from the looping way they move, as if measuring the ground.',
+    source: wiki('Caterpillar'),
+    evidence: 'the word geometrid means earth-measurer in greek'
+  },
+  {
+    id: 'butterflies-s08',
+    level: 'intermediate',
+    topic: 'Monarchs',
+    question: 'What happens to a monarch\'s chrysalis about 12 hours before the butterfly comes out?',
+    options: ['It turns see-through, showing the wings inside', 'It turns bright red all over', 'It drops off its leaf to the ground', 'It swells to double its size'],
+    answer: 'It turns see-through, showing the wings inside',
+    funFact: 'The black and orange of the wings can be seen through the clear casing.',
+    source: wiki('Monarch_butterfly'),
+    evidence: 'it becomes transparent, revealing the black and orange colors'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'butterflies-k01',
+    level: 'easy',
+    topic: 'Caterpillars',
+    question: 'The saddleback caterpillar of North America is named for what?',
+    options: ['A marking on its back that looks like a saddle', 'Its habit of riding on other insects', 'The shape of its cocoon', 'Its brown leather-like skin'],
+    answer: 'A marking on its back that looks like a saddle',
+    funFact: 'Do not touch it: hollow spines at both ends release an irritating toxin.',
+    source: wiki('Saddleback_caterpillar'),
+    evidence: 'which resembles a saddle'
+  },
+  {
+    id: 'butterflies-k02',
+    level: 'easy',
+    topic: 'Moths',
+    question: 'What marking gives the death\'s-head hawkmoth its name?',
+    options: ['A skull-like pattern on its back', 'A black cross on each wing', 'Red eye spots', 'A white ring around its body'],
+    answer: 'A skull-like pattern on its back',
+    funFact: 'The African species is the largest moth in the British Isles, with a wingspan of about 12 cm.',
+    source: wiki('Death%27s-head_hawkmoth'),
+    evidence: 'vaguely human skull-shaped pattern of markings on the thorax'
+  },
+  {
+    id: 'butterflies-k03',
+    level: 'intermediate',
+    topic: 'Moths',
+    question: 'Adult death\'s-head hawkmoths are often seen raiding what?',
+    options: ['Beehives, for honey', 'Ant nests, for eggs', 'Bird nests, for feathers', 'Spider webs, for trapped insects'],
+    answer: 'Beehives, for honey',
+    funFact: 'Their mouthparts were first built for sucking up honey and later also came to make a squeaking sound.',
+    source: wiki('Death%27s-head_hawkmoth'),
+    evidence: 'commonly observed raiding beehives'
+  },
+  {
+    id: 'butterflies-k04',
+    level: 'easy',
+    topic: 'Moths',
+    question: 'Which is North America\'s largest native moth?',
+    options: ['Cecropia moth', 'Luna moth', 'Gypsy moth', 'Clothes moth'],
+    answer: 'Cecropia moth',
+    funFact: 'Females can have a wingspan of 13 to 18 cm or more.',
+    source: wiki('Hyalophora_cecropia'),
+    evidence: 'north america\'s largest native moth'
+  },
+  {
+    id: 'butterflies-k05',
+    level: 'difficult',
+    topic: 'Moths',
+    question: 'The huge Atlas moth is beaten in wingspan only by Attacus caesar and which other moth?',
+    options: ['The white witch', 'The luna moth', 'The death\'s-head hawkmoth', 'The peppered moth'],
+    answer: 'The white witch',
+    funFact: 'The Hercules moth beats the Atlas moth in total wing area.',
+    source: wiki('Attacus_atlas'),
+    evidence: 'only surpassed in wingspan by the white witch'
+  },
+  {
+    id: 'butterflies-k06',
+    level: 'difficult',
+    topic: 'Moths',
+    question: 'How does the female of an Australian ghost moth, Trictena atripalpis, lay her eggs?',
+    options: ['She scatters them while flying', 'She glues them under one leaf', 'She buries them in sand', 'She carries them on her back'],
+    answer: 'She scatters them while flying',
+    funFact: 'She can produce up to 40,000 eggs, aimed at the roots of gum trees.',
+    source: wiki('Trictena_atripalpis'),
+    evidence: 'which are scattered while flying'
+  },
+  {
+    id: 'butterflies-k07',
+    level: 'intermediate',
+    topic: 'Moths',
+    question: 'The wings of the Asian moth Macrocilix maia look like a picture of what?',
+    options: ['Flies feeding on bird droppings', 'A spider in its web', 'The face of an owl', 'A dead leaf with holes'],
+    answer: 'Flies feeding on bird droppings',
+    funFact: 'It even has a strong smell, making the disguise more convincing.',
+    source: wiki('Macrocilix_maia'),
+    evidence: 'resembling flies feeding on bird droppings'
+  },
+  {
+    id: 'butterflies-k08',
+    level: 'intermediate',
+    topic: 'Caterpillars',
+    question: 'The Australian gum-leaf skeletoniser caterpillar is nicknamed the "mad hatterpillar." Why?',
+    options: ['It keeps its old head shells stacked on its head like a hat', 'It wears pieces of leaves as a hat', 'It spins in circles when disturbed', 'It has bright, clashing colours'],
+    answer: 'It keeps its old head shells stacked on its head like a hat',
+    funFact: 'Each time it moults, the old head casing stays attached, building a tall stack.',
+    source: wiki('Uraba_lugens'),
+    evidence: 'nicknamed the mad hatterpillar'
+  },
+  {
+    id: 'butterflies-k09',
+    level: 'intermediate',
+    topic: 'Moths',
+    question: 'Butterflies have been seen drinking the tears of turtles and crocodiles. Most moths seen drinking tears are which sex?',
+    options: ['Males', 'Females', 'Equal numbers of both', 'Only queens'],
+    answer: 'Males',
+    funFact: 'The males are thought to collect sodium from the tears and pass it to females during mating.',
+    source: wiki('Lachryphagy'),
+    evidence: 'most moths observed drinking tears are male'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'butterflies-m01',
+    level: 'easy',
+    topic: 'Life cycle',
+    question: 'Some adult butterflies and moths never eat anything. How do they stay alive?',
+    options: ['On energy they stored as caterpillars', 'By drinking only rainwater', 'By eating their own wings', 'By sharing food with other butterflies'],
+    answer: 'On energy they stored as caterpillars',
+    funFact: 'They have no working mouths, so their adult lives are short.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 17'
   }
 ];

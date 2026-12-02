@@ -21,9 +21,13 @@ function WelcomeBack({ item, name, onClose }) {
       {item.source && (
         <p className="trivia-source">
           Source:{' '}
-          <a href={item.source} target="_blank" rel="noreferrer">
-            {item.source.replace(/^https?:\/\/(www\.)?/, '').replace(/_/g, ' ')}
-          </a>
+          {/^https?:\/\//.test(item.source) ? (
+            <a href={item.source} target="_blank" rel="noreferrer">
+              {item.source.replace(/^https?:\/\/(www\.)?/, '').replace(/_/g, ' ')}
+            </a>
+          ) : (
+            <cite>{item.source}</cite>
+          )}
         </p>
       )}
       <button type="button" className="button ghost" onClick={onClose}>

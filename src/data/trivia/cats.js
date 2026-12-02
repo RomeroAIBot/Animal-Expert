@@ -544,9 +544,9 @@ export const catQuestions = [
     question: 'Cats are described as what kind of carnivore?',
     options: ['Obligate carnivore', 'Facultative carnivore', 'Omnivore', 'Insectivore'],
     answer: 'Obligate carnivore',
-    funFact: 'They need a predominantly meat-based diet, and nutrients like taurine and arginine are essential.',
+    funFact: 'They are adapted to a low-fibre meat diet, and nutrients like taurine and arginine are essential.',
     source: 'https://en.wikipedia.org/wiki/Cat',
-    evidence: 'an obligate carnivore requiring a predominantly meat-based diet'
+    evidence: 'the cat is an obligate carnivore'
   },
   {
     id: 'cat-0390',
@@ -1098,7 +1098,7 @@ export const catQuestions = [
     answer: 'A gib',
     funFact: 'A female is a queen, and a spayed female is sometimes called a molly.',
     source: 'https://en.wikipedia.org/wiki/Cat',
-    evidence: '(or a gib, if neutered)'
+    evidence: 'or a gib, if neutered'
   },
   {
     id: 'cat-c20',
@@ -1481,6 +1481,19 @@ export const catQuestions = [
     funFact: 'A cat that feels warm to you is usually normal, since cats run a few degrees warmer than people.',
     source: 'https://www.merckvetmanual.com/special-subjects/reference-guides/normal-rectal-temperature-ranges',
     evidence: 'cat 38.1–39.2 100.5–102.5'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'cat-k01',
+    level: 'intermediate',
+    topic: 'Breeds',
+    question: 'The Sphynx breed began in 1966 when a hairless kitten named Prune was born in which city?',
+    options: ['Toronto', 'Cairo', 'Paris', 'Bangkok'],
+    answer: 'Toronto',
+    funFact: 'Hairlessness is a natural mutation; breeders built on it, and later on stray hairless cats found in Toronto in 1978.',
+    source: 'https://en.wikipedia.org/wiki/Sphynx_cat',
+    evidence: 'when a hairless male kitten named prune was born'
   }
 ];
 

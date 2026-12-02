@@ -190,5 +190,95 @@ export const salamanderQuestions = [
     funFact: 'It is a large newt, also called the northern crested newt or warty newt; its numbers are falling as ponds are lost.',
     source: wiki('Great_crested_newt'),
     evidence: 'its capture, disturbance, killing or trade, as well as the destruction of its habitats, are prohibited in most european countries'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'salamanders-k01',
+    level: 'intermediate',
+    topic: 'Hellbender',
+    question: 'How does the hellbender take in most of its oxygen?',
+    options: ['Through the wrinkly folds of skin on its sides', 'Through feathery gills', 'By gulping air at the surface', 'Through its tail'],
+    answer: 'Through the wrinkly folds of skin on its sides',
+    funFact: 'The frilly skin folds add surface area, a bit like a sponge.',
+    source: wiki('Hellbender'),
+    evidence: 'cutaneous gas exchange via capillaries found in its lateral skin folds'
+  },
+  {
+    id: 'salamanders-k02',
+    level: 'easy',
+    topic: 'Hellbender',
+    question: 'Besides "snot otter," which is another real nickname for the hellbender?',
+    options: ['Lasagna lizard', 'Pizza newt', 'Spaghetti snake', 'Noodle frog'],
+    answer: 'Lasagna lizard',
+    funFact: 'Others include devil dog, mud-devil and Allegheny alligator.',
+    source: wiki('Hellbender'),
+    evidence: 'snot otter, lasagna lizard, devil dog'
+  },
+  {
+    id: 'salamanders-k03',
+    level: 'intermediate',
+    topic: 'Olm',
+    question: 'In experiments, how long has an olm survived without food?',
+    options: ['Up to 10 years', 'Up to 10 days', 'Up to 10 weeks', 'It must eat every day'],
+    answer: 'Up to 10 years',
+    funFact: 'It can eat a lot at once and store the energy in its liver.',
+    source: wiki('Olm'),
+    evidence: 'an olm can survive up to 10 years without food'
+  },
+  {
+    id: 'salamanders-k04',
+    level: 'easy',
+    topic: 'Defense',
+    question: 'How does the northern slimy salamander defend itself?',
+    options: ['With sticky slime from its back and tail', 'With a venomous bite', 'By spraying acid', 'By puffing up like a balloon'],
+    answer: 'With sticky slime from its back and tail',
+    funFact: 'It is also called the sticky salamander.',
+    source: wiki('Plethodon_glutinosus'),
+    evidence: 'produces sticky slime from glands on its lower back and tail'
+  },
+  {
+    id: 'salamanders-k05',
+    level: 'intermediate',
+    topic: 'Defense',
+    question: 'When the Iberian ribbed newt is attacked, what pokes out through its skin?',
+    options: ['Its sharp ribs', 'Its teeth', 'Poison spines on its tail', 'Its claws'],
+    answer: 'Its sharp ribs',
+    funFact: 'The ribs pass through orange wart-like bumps on its sides and cause the newt little harm.',
+    source: wiki('Iberian_ribbed_newt'),
+    evidence: 'its sharp ribs can puncture through the stretched skin'
+  },
+  {
+    id: 'salamanders-k06',
+    level: 'difficult',
+    topic: 'Life cycle',
+    question: 'High in the mountains, how long can an alpine salamander\'s pregnancy last?',
+    options: ['About three years', 'About three weeks', 'About three months', 'About ten years'],
+    answer: 'About three years',
+    funFact: 'Unlike most salamanders, it never needs water to breed: the young are born fully formed on land.',
+    source: wiki('Alpine_salamander'),
+    evidence: 'the pregnancy lasts around three years'
+  },
+  {
+    id: 'salamanders-k07',
+    level: 'intermediate',
+    topic: 'Axolotl',
+    question: 'Besides limbs, which of these can an axolotl regrow?',
+    options: ['Parts of its brain and heart', 'Nothing but its tail', 'Only its skin', 'Only its teeth'],
+    answer: 'Parts of its brain and heart',
+    funFact: 'Axolotls heal without scars, which is why scientists study them.',
+    source: wiki('Axolotl'),
+    evidence: 'axolotls can even restore parts of their central nervous system'
+  },
+  {
+    id: 'salamanders-k08',
+    level: 'difficult',
+    topic: 'Axolotl',
+    question: 'When it was published in 2018, the axolotl\'s genome was the largest animal genome sequenced so far. About how many base pairs is it?',
+    options: ['32 billion', '3 million', '3 billion', '320 billion'],
+    answer: '32 billion',
+    funFact: 'That is roughly ten times the size of the human genome.',
+    source: wiki('Axolotl'),
+    evidence: 'the largest animal genome completed at the time'
   }
 ];

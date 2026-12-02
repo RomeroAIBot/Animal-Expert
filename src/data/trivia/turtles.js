@@ -181,5 +181,83 @@ export const turtleQuestions = [
     funFact: 'It is native to the central and southern United States but now lives wild in many other countries.',
     source: wiki('Red-eared_slider'),
     evidence: 'is the most invasive chelonian'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'turtles-k01',
+    level: 'easy',
+    topic: 'Sea turtles',
+    question: 'Which turtle is also the fastest-moving reptile?',
+    options: ['Leatherback sea turtle', 'Galápagos tortoise', 'Box turtle', 'Red-eared slider'],
+    answer: 'Leatherback sea turtle',
+    funFact: 'Guinness World Records once listed a leatherback swimming at about 35 km/h.',
+    source: wiki('Leatherback_sea_turtle'),
+    evidence: 'they are also the fastest-moving reptiles'
+  },
+  {
+    id: 'turtles-k02',
+    level: 'easy',
+    topic: 'Species',
+    question: 'How did the chicken turtle of the southeastern United States get its name?',
+    options: ['From the taste of its meat', 'From the clucking sound it makes', 'From the eggs it lays in chicken coops', 'From its feather-like scales'],
+    answer: 'From the taste of its meat',
+    funFact: 'It also has an extremely long neck, which helps it catch fast-moving prey.',
+    source: wiki('Chicken_turtle'),
+    evidence: 'apparently a reference to the taste of its meat'
+  },
+  {
+    id: 'turtles-k03',
+    level: 'intermediate',
+    topic: 'Species',
+    question: 'How does the Chinese softshell turtle get rid of urea, a waste product?',
+    options: ['Through its mouth', 'Through its skin', 'By sweating', 'Through its shell'],
+    answer: 'Through its mouth',
+    funFact: 'It simply rinses its mouth in the water. This saves water, helping it live in salty, brackish water.',
+    source: wiki('Chinese_softshell_turtle'),
+    evidence: 'secrete urea from their mouths'
+  },
+  {
+    id: 'turtles-k04',
+    level: 'intermediate',
+    topic: 'Sea turtles',
+    question: 'Hawksbill sea turtles live around coral reefs mainly because they like to eat what?',
+    options: ['Sponges and corals', 'Seagrass only', 'Sharks', 'Seabirds'],
+    answer: 'Sponges and corals',
+    funFact: 'Their shells were long hunted as the main source of "tortoiseshell."',
+    source: wiki('Hawksbill_sea_turtle'),
+    evidence: 'their preference for eating sponges and corals'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'turtles-m01',
+    level: 'intermediate',
+    topic: 'Shells',
+    question: 'About how many bones are joined together to make a turtle\'s shell?',
+    options: ['About 60', 'About 6', 'About 600', 'None; a shell has no bones'],
+    answer: 'About 60',
+    funFact: 'The shell is part of the turtle\'s skeleton, so a turtle can never crawl out of it.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 44'
+  },
+  {
+    id: 'turtles-m02',
+    level: 'easy',
+    topic: 'Shells',
+    question: 'Can a turtle feel things through its shell?',
+    options: ['Yes', 'No, the shell is numb like a fingernail', 'Only when the shell is wet', 'Only baby turtles can'],
+    answer: 'Yes',
+    funFact: 'The shell is living bone, made of many bones joined together.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 44'
+  },
+  {
+    id: 'turtles-m03',
+    level: 'easy',
+    topic: 'Lifespan',
+    question: 'Turtles and tortoises can live to be more than how many years old?',
+    options: ['150', '15', '5', '1,000'],
+    answer: '150',
+    funFact: 'A tortoise lives on land, while most turtles spend much of their lives in water.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 44'
   }
 ];

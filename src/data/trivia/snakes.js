@@ -777,7 +777,7 @@ export const snakeQuestions = [
     answer: 'Reticulated python',
     funFact: 'The green anaconda is the heaviest, but reticulated pythons have been reliably measured at over 6 meters (20 feet).',
     source: 'https://en.wikipedia.org/wiki/Reticulated_python',
-    evidence: 'it is the world\'s longest snake'
+    evidence: 'the mainland subspecies is the world\'s longest snake'
   },
   {
     id: 'snakes-0228',
@@ -2085,6 +2085,19 @@ export const snakeQuestions = [
     funFact: 'To glide, a flying snake flattens its belly and keeps making S-shaped waves in the air.',
     source: 'https://en.wikipedia.org/wiki/Chrysopelea',
     evidence: 'There are five species within the genus'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'snakes-k01',
+    level: 'difficult',
+    topic: 'Venom',
+    question: 'Spitting cobras aim their venom at an attacker\'s eyes and face. About how accurate are they?',
+    options: ['About 90 percent', 'About 10 percent', 'About 50 percent', 'They spray at random'],
+    answer: 'About 90 percent',
+    funFact: 'The ability to spit evolved separately in different cobras, an example of convergent evolution.',
+    source: 'https://en.wikipedia.org/wiki/Spitting_cobra',
+    evidence: 'directing their spray to the eyes and face of an aggressor with 90% accuracy'
   }
 ];
 

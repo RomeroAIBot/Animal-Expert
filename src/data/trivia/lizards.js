@@ -233,5 +233,151 @@ export const lizardQuestions = [
     funFact: 'Its order, Rhynchocephalia, was once highly diverse. The Māori name means "peaks on the back".',
     source: wiki('Tuatara'),
     evidence: 'it is the only extant member of a distinct lineage'
+  },
+
+  // Added December 2026: topics suggested by two animal fact books, each fact checked against Wikipedia.
+  {
+    id: 'lizards-k01',
+    level: 'intermediate',
+    topic: 'Movement',
+    question: 'When the common basilisk runs across water, which legs does it use?',
+    options: ['Only its hind legs', 'All four legs', 'Only its front legs', 'It slides on its belly'],
+    answer: 'Only its hind legs',
+    funFact: 'Its nickname is the Jesus Christ lizard, and it can also stay underwater for up to half an hour.',
+    source: wiki('Common_basilisk'),
+    evidence: 'runs on only its hind legs in an upright position'
+  },
+  {
+    id: 'lizards-k02',
+    level: 'intermediate',
+    topic: 'Movement',
+    question: 'About how far have flying dragon (Draco) lizards been recorded gliding in one go?',
+    options: ['60 metres', '6 metres', '600 metres', '2 kilometres'],
+    answer: '60 metres',
+    funFact: 'Over that 60 m glide, a lizard loses only about 10 m of height.',
+    source: wiki('Draco_(lizard)'),
+    evidence: 'glides as long as 60 m (200 ft) have been recorded'
+  },
+  {
+    id: 'lizards-k03',
+    level: 'intermediate',
+    topic: 'Komodo dragon',
+    question: 'About how many serrated, often-replaced teeth does a Komodo dragon have?',
+    options: ['About 60', 'About 6', 'About 300', 'None'],
+    answer: 'About 60',
+    funFact: 'Each tooth can be up to 2.5 cm long, with saw-like edges.',
+    source: wiki('Komodo_dragon'),
+    evidence: 'about 60 frequently replaced, serrated teeth'
+  },
+  {
+    id: 'lizards-k04',
+    level: 'intermediate',
+    topic: 'Komodo dragon',
+    question: 'Local people on Komodo Island call the Komodo dragon "buaya darat." What does that mean?',
+    options: ['Land crocodile', 'Giant snake', 'Fire lizard', 'King of the island'],
+    answer: 'Land crocodile',
+    funFact: 'Another local name, biawak raksasa, means giant monitor.',
+    source: wiki('Komodo_dragon'),
+    evidence: 'referred to as ora, buaya darat'
+  },
+  {
+    id: 'lizards-k05',
+    level: 'difficult',
+    topic: 'Komodo dragon',
+    question: 'After digesting a meal, what does a Komodo dragon cough up?',
+    options: ['A pellet of horns, hair and teeth', 'Its whole stomach', 'A ball of its own shed skin', 'Nothing; it digests everything'],
+    answer: 'A pellet of horns, hair and teeth',
+    funFact: 'The pellet is covered in smelly mucus, which the dragon rubs off its face in the dirt.',
+    source: wiki('Komodo_dragon'),
+    evidence: 'regurgitates a mass of horns, hair, and teeth known as the gastric pellet'
+  },
+  {
+    id: 'lizards-k06',
+    level: 'intermediate',
+    topic: 'Geckos',
+    question: 'What are the tiny hair-like structures on gecko toe pads that let them climb walls called?',
+    options: ['Setae', 'Scutes', 'Spiracles', 'Barbels'],
+    answer: 'Setae',
+    funFact: 'They are self-cleaning and usually shake off dirt within a few steps.',
+    source: wiki('Gecko'),
+    evidence: 'spatula-shaped setae arranged in lamellae on gecko footpads'
+  },
+  {
+    id: 'lizards-k07',
+    level: 'difficult',
+    topic: 'Geckos',
+    question: 'The larger leaf-tailed geckos of Madagascar hold which record?',
+    options: ['The most edge-of-jaw teeth of any living reptile, bird or mammal', 'The longest tongue of any lizard', 'The loudest call of any lizard', 'The fastest sprint of any lizard'],
+    answer: 'The most edge-of-jaw teeth of any living reptile, bird or mammal',
+    funFact: 'Leaf-tailed geckos, genus Uroplatus, are also masters of camouflage on tree bark.',
+    source: wiki('Uroplatus'),
+    evidence: 'largest number of marginal teeth among all living amniotes'
+  },
+  {
+    id: 'lizards-k08',
+    level: 'intermediate',
+    topic: 'Species',
+    question: 'The long-tailed grass lizard of Asia has a tail about how long compared with its body?',
+    options: ['Over three times as long', 'About half as long', 'Exactly as long', 'Ten times as long'],
+    answer: 'Over three times as long',
+    funFact: 'The tail can grip like a hand, and the lizard can drop it to escape and grow a new one.',
+    source: wiki('Takydromus_sexlineatus'),
+    evidence: 'tail length is usually over three times the body'
+  },
+  {
+    id: 'lizards-k09',
+    level: 'intermediate',
+    topic: 'Species',
+    question: 'Brookesia nana, a tiny chameleon from Madagascar described in 2021, may be the world\'s smallest what?',
+    options: ['Reptile', 'Bird', 'Mammal', 'Insect'],
+    answer: 'Reptile',
+    funFact: 'Adult males are only about 22 mm long, tail included.',
+    source: wiki('Brookesia_nana'),
+    evidence: 'it could represent the world\'s smallest reptile'
+  },
+  {
+    id: 'lizards-k10',
+    level: 'intermediate',
+    topic: 'Defense',
+    question: 'The blood a Texas horned lizard squirts from its eyes tastes foul to which kind of predator?',
+    options: ['Dogs, coyotes and wolves', 'Hawks and eagles', 'Snakes', 'Ants'],
+    answer: 'Dogs, coyotes and wolves',
+    funFact: 'It can aim the stream of blood up to about 1.5 metres.',
+    source: wiki('Texas_horned_lizard'),
+    evidence: 'foul-tasting to canine predators'
+  },
+  {
+    id: 'lizards-k11',
+    level: 'intermediate',
+    topic: 'Venom',
+    question: 'A chemical found in Gila monster venom led to which kind of modern medicine?',
+    options: ['Drugs for type 2 diabetes and obesity', 'Painkillers for headaches', 'Antibiotics', 'Cough syrup'],
+    answer: 'Drugs for type 2 diabetes and obesity',
+    funFact: 'The chemical, exendin-4, was the starting point for GLP-1 drugs.',
+    source: wiki('Gila_monster'),
+    evidence: 'formed the basis for the development of the glp-1 receptor agonists'
+  },
+  {
+    id: 'lizards-k12',
+    level: 'easy',
+    topic: 'Venom',
+    question: 'The Gila monster is named after what?',
+    options: ['The Gila River Basin', 'The scientist who found it', 'A monster from an old story', 'The sound of its hiss'],
+    answer: 'The Gila River Basin',
+    funFact: 'It lives in the southwestern United States and northwestern Mexico.',
+    source: wiki('Gila_monster'),
+    evidence: 'refers to the gila river basin'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'lizards-m01',
+    level: 'easy',
+    topic: 'Chameleons',
+    question: 'A chameleon\'s tongue can be how long?',
+    options: ['As long as its whole body', 'About as long as its head', 'Only a few millimetres', 'Twice as long as a person\'s arm'],
+    answer: 'As long as its whole body',
+    funFact: 'It shoots the tongue out to catch insects and can also move each eye on its own.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 77'
   }
 ];

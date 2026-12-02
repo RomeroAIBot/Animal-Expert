@@ -38,12 +38,17 @@ function TriviaQuestionCard({ question, selected, onAnswer, onNext, nextLabel = 
             <strong>{answeredCorrectly ? 'Correct!' : 'Not quite.'}</strong> The answer is {question.answer}.
           </p>
           {question.funFact && question.funFact !== question.answer && <p>{question.funFact}</p>}
-          {hasLinkSource && (
+          {question.source && (
             <p className="trivia-source">
               Source:{' '}
-              <a href={question.source} target="_blank" rel="noreferrer">
-                {new URL(question.source).hostname.replace(/^www\./, '')}
-              </a>
+              {hasLinkSource ? (
+                <a href={question.source} target="_blank" rel="noreferrer">
+                  {new URL(question.source).hostname.replace(/^www\./, '')}
+                </a>
+              ) : (
+                // A book or other print source has no link, so show its name as plain text.
+                <cite>{question.source}</cite>
+              )}
             </p>
           )}
           <ReportProblem

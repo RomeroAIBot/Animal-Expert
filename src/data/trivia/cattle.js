@@ -485,5 +485,17 @@ export const cattleQuestions = [
     funFact: 'They are the rumen, reticulum, omasum and abomasum, which is why people often say cows have four stomachs.',
     source: wiki('Cattle'),
     evidence: 'one large stomach with four compartments'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'cattle-m01',
+    level: 'easy',
+    topic: 'Behavior',
+    question: 'Cows can sleep standing up. When can they dream?',
+    options: ['Only when lying down', 'Only when standing up', 'Only during the day', 'Cows never dream'],
+    answer: 'Only when lying down',
+    funFact: 'So a comfortable place to lie down matters for a cow\'s rest.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 96'
   }
 ];

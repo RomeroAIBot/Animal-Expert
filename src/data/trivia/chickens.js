@@ -1883,6 +1883,18 @@ export const chickenQuestions = [
     funFact: 'Birds run much warmer than people, which is why a hen feels so warm in your hands.',
     source: 'https://www.merckvetmanual.com/special-subjects/reference-guides/normal-rectal-temperature-ranges',
     evidence: 'chicken (daylight) 40.6–43.0 105.0–109.4'
+  },
+
+  // Added December 2026: facts from The Illustrated Compendium of Amazing Animal Facts, cited to the book.
+  {
+    id: 'chickens-m01',
+    level: 'easy',
+    topic: 'Flight',
+    question: 'How long did the longest recorded flight of a chicken last?',
+    options: ['13 seconds', '3 seconds', '13 minutes', '1 hour'],
+    answer: '13 seconds',
+    funFact: 'Chickens can fly, but only in short bursts, usually to get up onto a perch or over a fence.',
+    source: 'The Illustrated Compendium of Amazing Animal Facts by Maja Säfström (2016), page 89'
   }
 ];
 
